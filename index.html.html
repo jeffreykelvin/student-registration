@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Creative Autobiography</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #4facfe;
+            color: #333;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            animation: fadeIn 2s ease-in-out;
+            background: linear-gradient(45deg, #f093fb, #f5576c, #4facfe);
+            background-size: 400% 400%;
+            animation: gradientBG 6s ease infinite;
+        }
+
+
+        @keyframes gradientBG {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        header {
+            padding: 40px;
+            position: relative;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #fff;
+            font-weight: 700;
+            text-transform: uppercase;
+            text-shadow: 4px 4px 6px rgba(0, 0, 0, 0.4);
+            animation: textAnimation 2s ease-in-out;
+        }
+
+        @keyframes textAnimation {
+            0% {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        header p {
+            font-size: 1.5em;
+            color: #ddd;
+            margin-top: 10px;
+        }
+
+        header img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-top: 20px;
+            border: 5px solid #fff;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease;
+        }
+
+        header img:hover {
+            transform: scale(1.1) rotate(10deg);
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.95);
+            margin: 50px auto;
+            padding: 40px;
+            border-radius: 15px;
+            width: 80%;
+            max-width: 900px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            animation: slideUp 1s ease-in-out;
+            position: relative;
+        }
+
+        section h2 {
+            color: #4a90e2;
+            font-size: 2em;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        section p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            color: #333;
+        }
+
+
+        .floating {
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: #4a90e2;
+        }
+
+        .timeline-item {
+            margin-bottom: 20px;
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -20px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            background: #4a90e2;
+            border-radius: 50%;
+        }
+
+
+        .goals {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .goal-item {
+            background: #f0f8ff;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px;
+            width: 280px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .goal-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .goal-item h3 {
+            color: #4a90e2;
+            margin-bottom: 10px;
+        }
+
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            section {
+                width: 90%;
+                padding: 20px;
+            }
+
+            .goals {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .goal-item {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>My Autobiography</h1>
+        <p>By Jeffrey Kelvin C. Estrella</p>
+        <img src="https://scontent.fceb3-1.fna.fbcdn.net/v/t39.30808-6/481222919_953013470235376_6703594959692491007_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeETbHCf7-Ue3h7RwH1U0y9uHzeZnJkYeeUfN5mcmRh55ZXMwqgLE0sfn_3V9xWAmmJQmAQDBgtA8-qKcyi9tAx1&_nc_ohc=yW2ntda3xAkQ7kNvwE29oG3&_nc_oc=AdmnVZ6-t-FjMRFtc3FapqTlHCKPEgz3vYN1DPwNO66K63hpyKQzJN7cZS7hGuUOHsc&_nc_zt=23&_nc_ht=scontent.fceb3-1.fna&_nc_gid=OxXG5nyRAhicgaEKRVAcfg&oh=00_AfdMoBZSZa-2xdqoveUhyTQY8y3H6CEHHogSbMwRpeBuOw&oe=68F90532"
+            alt="My Photo">
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>Hello! My name is Jeffrey Kelvin Estrella. Born and raised in Lapu-Lapu City, I've always been driven by a
+            passion for learning and creativity. I thrive on exploring new ideas, whether it's through code, sports, or
+            everyday adventures. My journey is about constant growth and making meaningful connections.</p>
+    </section>
+
+    <section>
+        <h2>My Journey</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>Early Education</h3>
+                <p>I began my educational path at Asian Learning Center Inc., where I first discovered my love for
+                    badminton—a sport that taught me discipline and teamwork.</p>
+            </div>
+            <div class="timeline-item">
+                <h3>Skill Development</h3>
+                <p>Over the years, I've honed my skills in programming, diving into languages like Python and
+                    JavaScript. Each project is a step toward mastering the digital world.</p>
+            </div>
+            <div class="timeline-item">
+                <h3>Ongoing Learning</h3>
+                <p>Today, I continue to learn new technologies and embrace challenges, always pushing the boundaries of
+                    what I can achieve.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>My Goals</h2>
+        <div class="goals">
+            <div class="goal-item">
+                <h3>Become an IT Expert</h3>
+                <p>Aim to excel in the field of Information Technology, developing innovative solutions that solve
+                    real-world problems.</p>
+            </div>
+            <div class="goal-item">
+                <h3>Positive Impact</h3>
+                <p>Make a difference in my community by sharing knowledge, mentoring others, and contributing to
+                    projects that uplift people.</p>
+            </div>
+            <div class="goal-item">
+                <h3>Personal Growth</h3>
+                <p>Continue evolving through lifelong learning, balancing work with hobbies like badminton to maintain a
+                    healthy, inspired life.</p>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
